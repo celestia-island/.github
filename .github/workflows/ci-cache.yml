@@ -4,7 +4,7 @@ on:
   # Basic check (sub-minute, no compile): runs after a squash merge, never on
   # the pull request itself (2026-11-06 trigger policy).
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 jobs:
   cache-policy:
