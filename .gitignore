@@ -4,3 +4,15 @@
 /celestia-devtools.just
 # mimosa security-scan state
 .mimosa/
+
+# OS and editor droppings
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.bak
+*.orig
+*.tmp
+*.swp
+*.swo
+*~
